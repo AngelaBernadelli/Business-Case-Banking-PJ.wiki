@@ -59,4 +59,3 @@ Cada página do projeto documenta de forma padronizada:
 * O **código SQL completo**, com comentários e lógica de negócio;
 * A **interpretação dos resultados**;
 * E, quando aplicável, as **boas práticas de modelagem e arquitetura de dados** utilizadas.
-
