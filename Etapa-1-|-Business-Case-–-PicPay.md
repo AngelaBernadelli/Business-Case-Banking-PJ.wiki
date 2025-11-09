@@ -197,5 +197,3 @@ SET SQL_SAFE_UPDATES = 1;
 | Linhas com `registration_month_date = 0`            | 0 (corrigidas)                      |
 
 ---
-
-
