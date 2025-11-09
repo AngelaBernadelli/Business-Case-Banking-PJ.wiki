@@ -1,4 +1,4 @@
-<h1> Etapa 2 — Visão Mensal por Cliente (Tabela Gold Lógica)</h1>
+<h1> Tarefa 2 — Visão Mensal por Cliente (Tabela Gold Lógica)</h1>
 <h2> Objetivo da Tarefa 2</h2>
 <p>A Tarefa 2 pede a criação de uma <strong>tabela agregada</strong>, com <strong>1 linha por cliente por mês</strong>, contendo:</p>
 <ul>
