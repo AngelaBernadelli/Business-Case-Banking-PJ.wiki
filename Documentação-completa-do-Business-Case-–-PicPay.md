@@ -112,7 +112,7 @@ A camada **Silver** tem como propósito **padronizar e transformar os dados** br
 
 ---
 
-### 💾 Criação da Estrutura Silver
+### Criação da Estrutura Silver
 
 ```sql
 CREATE TABLE case_banking_pj.transactions_silver (
