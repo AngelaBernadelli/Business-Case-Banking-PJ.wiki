@@ -1,4 +1,4 @@
-## Etapa 1 — Criação da Tabela Bronze (`transactions_bronze`)
+## Tarefa 1 — Criação da Tabela Bronze (`transactions_bronze`)
 
 ### O que é a Camada Bronze?
 
