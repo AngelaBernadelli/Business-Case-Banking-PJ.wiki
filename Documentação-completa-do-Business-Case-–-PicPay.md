@@ -1,23 +1,3 @@
-<h1> Business Case – PicPay | Documentação Técnica (SQL Pipeline)</h1>
-<h2> Introdução</h2>
-<p>Este repositório documenta a construção da <strong>pipeline de dados SQL</strong> para o <strong>Business Case – PicPay</strong>.<br>
-Todas as etapas foram desenvolvidas no <strong>MySQL Workbench</strong>, seguindo as orientações do desafio técnico.</p>
-<blockquote>
-<p> <strong>Trecho original do case:</strong><br>
-“Esperamos que você faça todos os cálculos e manipulações usando uma ferramenta de dados baseada em SQL.”</p>
-</blockquote>
-<p>O projeto foi estruturado com base em um <strong>modelo de arquitetura em camadas</strong> — <strong>Bronze → Silver → Gold</strong> — com o objetivo de garantir <strong>qualidade, rastreabilidade e governança dos dados</strong>, além de permitir reprocessamentos e auditorias futuras.</p>
-<hr>
-<h2> Ferramentas Utilizadas</h2>
-
-Ferramenta | Finalidade
--- | --
-MySQL Workbench | Criação e manipulação das tabelas SQL, execução das queries e modelagem do banco.
-Linguagem SQL | Implementação da pipeline (DDL, DML, CTEs e funções de janela).
-Excel | Validação e comparação dos resultados obtidos em cada fase.
-GitHub | Versionamento e documentação do projeto.
----
-
 #  Business Case – PicPay | Documentação Técnica (SQL Pipeline)
 
 ## Introdução
