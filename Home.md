@@ -1,1 +1,1 @@
-Welcome to the Business-Case---PicPay wiki!
+Welcome to the Business-Case-Banking-PJ wiki!
