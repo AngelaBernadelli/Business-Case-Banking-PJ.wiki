@@ -1,8 +1,8 @@
-#  Business Case – PicPay | Documentação Técnica (SQL Pipeline)
+#  Business Case – Banking PJ | Documentação Técnica (SQL Pipeline)
 
 ## Introdução
 
-Este repositório documenta a construção da **pipeline de dados SQL** para o **Business Case – PicPay**.
+Este repositório documenta a construção da **pipeline de dados SQL** para o **Business Case – Banking PJ**.
 Todas as etapas foram desenvolvidas no **MySQL Workbench**, seguindo as orientações do desafio técnico.
 
 > **Trecho original do case:**
